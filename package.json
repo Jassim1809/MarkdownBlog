@@ -1,0 +1,26 @@
+{
+  "name": "markdown",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "devStart": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dompurify": "^3.3.1",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "jsdom": "^28.0.0",
+    "marked": "^17.0.2",
+    "method-override": "^3.0.0",
+    "mongoose": "^9.1.5",
+    "slugify": "^1.6.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
